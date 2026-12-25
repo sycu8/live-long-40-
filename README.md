@@ -1,10 +1,13 @@
 # VivaAge
 
-**Chuẩn bị hôm nay, tự chủ về sau.**
+**[https://vivaage.orangecloud.vn](https://vivaage.orangecloud.vn)** &nbsp; · &nbsp; [Luồng người dùng chính](#luồng-người-dùng-chính) · [Kiến trúc](#kiến-trúc) · [Thiết lập local (chính xác)](#thiết-lập-local-chính-xác)
 
-Progressive Web App giúp người Việt từ tuổi **40+** chủ động chuẩn bị sức khỏe, tài chính và kỹ năng chăm sóc — qua đánh giá mức độ sẵn sàng, kế hoạch 30 ngày, thư viện giáo dục và chatbot trả lời có nguồn.
+Tự đánh giá mức độ sẵn sàng sau tuổi 40 và chọn việc cụ thể để chuẩn bị cho sức khỏe, tài chính và chăm sóc gia đình.
 
-- **Live:** [https://vivaage.orangecloud.vn](https://vivaage.orangecloud.vn)
+A Vietnamese web app for adults aged 40 and over to assess readiness for later life and build a 30-day plan for health, finances and caregiving.
+
+> **Bắt đầu** · Bắt đầu bằng bài tự đánh giá, chọn một mục tiêu trong 30 ngày rồi tra cứu tài liệu phù hợp với việc bạn muốn làm.
+
 - **Tên:** “Viva” gợi sức sống; “Age” gắn healthy aging.
 - **Repo:** https://github.com/sycu8/live-long-40-
 
